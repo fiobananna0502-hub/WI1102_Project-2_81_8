@@ -68,6 +68,7 @@ ROUTES = {
     "Tegalluar Summarecon (Bandung)": {
         "1": ("Halim (Jakarta)", 150000),
         "2": ("Karawang", 150000),
+        "3": ("Padalarang (Bandung)", 50000)
     }
 }
 
